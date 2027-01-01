@@ -266,6 +266,12 @@ def fold_ical_line(line: str) -> list[str]:
     for character in line:
         encoded_length = len(character.encode("utf-8"))
         if byte_count + encoded_length > 75:
+            if current.endswith(" "):
+                current = current[:-1]
+                folded.append(current)
+                current = "  " + character
+                byte_count = 2 + encoded_length
+                continue
             folded.append(current)
             current = " " + character
             byte_count = 1 + encoded_length

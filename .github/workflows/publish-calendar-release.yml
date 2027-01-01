@@ -1,0 +1,63 @@
+name: Publish calendar release
+
+on:
+  push:
+    tags:
+      - "calendar-*"
+  workflow_dispatch:
+    inputs:
+      year:
+        description: Calendar year to publish
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Determine calendar year
+        id: calendar
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref_name }}
+          INPUT_YEAR: ${{ inputs.year }}
+        run: |
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            year="$INPUT_YEAR"
+          else
+            year="${REF_NAME#calendar-}"
+          fi
+
+          if [[ ! "$year" =~ ^[0-9]{4}$ ]]; then
+            echo "Expected a four-digit calendar year, got: $year" >&2
+            exit 1
+          fi
+
+          echo "year=$year" >> "$GITHUB_OUTPUT"
+
+      - name: Generate calendar
+        run: |
+          python wolfau_to_ical.py \
+            "https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Events%20nach%20Jahr/${{ steps.calendar.outputs.year }}/-" \
+            --output "wolfau-termine-${{ steps.calendar.outputs.year }}.ics"
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YEAR: ${{ steps.calendar.outputs.year }}
+        run: |
+          gh release create "calendar-$YEAR" "wolfau-termine-$YEAR.ics" \
+            --title "Gemeinde Wolfau Termine $YEAR" \
+            --notes "Ganztägige Kalendertermine für $YEAR. Uhrzeiten und Beschreibungen stehen in den Notizen."

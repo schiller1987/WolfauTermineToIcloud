@@ -1,7 +1,13 @@
 import unittest
 from datetime import date
 
-from wolfau_to_ical import Event, EventDescriptionParser, EventListParser, build_ical
+from wolfau_to_ical import (
+    Event,
+    EventDescriptionParser,
+    EventListParser,
+    build_ical,
+    fold_ical_line,
+)
 
 
 class EventParsingTests(unittest.TestCase):
@@ -63,6 +69,12 @@ class EventParsingTests(unittest.TestCase):
 
         self.assertIn("DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr", output)
         self.assertNotIn("Samstag", output)
+
+    def test_fold_does_not_leave_trailing_whitespace(self):
+        folded = fold_ical_line("A" * 74 + " B")
+
+        self.assertEqual(folded, ["A" * 74, "  B"])
+        self.assertTrue(all(line == line.rstrip() for line in folded))
 
 
 if __name__ == "__main__":

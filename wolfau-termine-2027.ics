@@ -1,0 +1,1446 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WolfauTermineToIcloud//DE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:1580-20270102@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1580/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1627-20270106@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Evang. Tochtergemeinde Gottesdienst
+DESCRIPTION:Uhrzeit: 09:30 Uhr\nGottesdienst mit Heiligem Abendmahl der Eva
+ ng. Tochtergemeinde A.B. (Turmschule Wolfau)\, 09.30 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1627/-/evang-tochtergemeinde-gottesdienst
+END:VEVENT
+BEGIN:VEVENT
+UID:1614-20270108@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1614/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1554-20270108@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1554/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1541-20270109@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1541/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1555-20270122@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1555/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1602-20270123@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1602/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1628-20270123@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Stelzenschnapsen des ÖKB\, GH Prenner
+DESCRIPTION:Uhrzeit: 14:00 Uhr\nStelzenschnapsen des ÖKB im Gasthaus Prenn
+ er\, 14.00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1628/-/stelzenschnapsen-des-oekb-gh-prenner
+END:VEVENT
+BEGIN:VEVENT
+UID:1595-20270126@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAM GRABEN\, AUGASSE\, BIENENWEG\,
+  ENGE GASSE\, FALKENWEG\, GARTENGASSE\, GRABENHÄUSER\, HOHLWEG\, HÜGELWE
+ G\, KAPELLENWEG\, KURZE GASSE\, MEIERHOF\, MEIERHOFSTRASSE\, REILWEG\, UNT
+ ERBERGENSTRASSE\, UNTERE HÖHENSTRASSE - Dienstag\, 26. Jänner 2027\, 07:
+ 00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1595/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1629-20270130@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Kindermaskenball der Volksschule
+DESCRIPTION:Uhrzeit: 14:00 Uhr\nKindermaskenball der Volksschule in der Gem
+ eindehalle Wolfau\, 14.00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1629/-/kindermaskenball-der-volksschule
+END:VEVENT
+BEGIN:VEVENT
+UID:1542-20270203@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1542/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1615-20270205@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1615/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1556-20270205@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1556/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1630-20270206@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Faschingsumzug des SV Wolfau
+DESCRIPTION:Faschingsumzug des SV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1630/-/faschingsumzug-des-sv-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1581-20270211@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1581/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1557-20270219@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1557/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1603-20270220@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1603/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1589-20270223@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAHORNGASSE\, APFELGASSE\, BADGASS
+ E\, BIRKENGASSE\, BIRNENGASSE\, BRUNNENGASSE\, BUCHENWEG\, ERLENGASSE\, FE
+ LDGASSE\, FICHTENGASSE\, FRIEDHOFGASSE\, GASEN\, GASSL\, GEWERBEPARK\, GRU
+ NDWEG\, GRUNDWINKEL\, HAUPTSTRASSE\, IM FELD\, KEMETER STRASSE\, KOHLSTATT
+ \, KOHRIEGELWEG\, LÄRCHENGASSE\, MARILLENWEG\, MÜHLWINKEL\, OBERBERGENST
+ RASSE\, OBERE HÖHENSTRASSE\, PANORAMAWEG\, PFIRSICHGASSE\, PODLER\, RASCH
+ LERWEG\, ROSENWEG\, SACKGASSE\, SANDGASSE\, SANDRIEGEL\, SIEDLUNGSSTRASSE\
+ , SONNENWEG\, SPORTPLATZGASSE\, STEINLEITEN\, STERNENGASSE\, WALDGASSE\, W
+ ASSERGASSE\, WEIßKAMMELWEG\, ZAUNGASSE\, ZUSTELGRABEN - Dienstag\, 23. Fe
+ ber 2027\, 07:00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1589/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1631-20270227@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:FF Jahreshauptdienstbesprechung mit Neuwahlen
+DESCRIPTION:Jahreshauptdienstbesprechung mit Neuwahlen der Freiwilligen Feu
+ erwehr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1631/-/ff-jahreshauptdienstbesprechung-mit-neuwahlen
+END:VEVENT
+BEGIN:VEVENT
+UID:1543-20270303@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1543/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1616-20270305@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1616/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1558-20270305@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1558/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1632-20270307@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:MV Generalversammlung
+DESCRIPTION:Uhrzeit: 10:00 Uhr\nGeneralversammlung des MV Wolfau\, 10.00 Uh
+ r
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1632/-/mv-generalversammlung
+END:VEVENT
+BEGIN:VEVENT
+UID:1633-20270307@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:ÖKB Jahreshauptversammlung\, GH Flasch
+DESCRIPTION:Jahreshauptversammlung des ÖKB im Gasthaus Flasch
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1633/-/oekb-jahreshauptversammlung-gh-flasch
+END:VEVENT
+BEGIN:VEVENT
+UID:1559-20270319@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1559/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1604-20270320@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1604/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1596-20270323@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAM GRABEN\, AUGASSE\, BIENENWEG\,
+  ENGE GASSE\, FALKENWEG\, GARTENGASSE\, GRABENHÄUSER\, HOHLWEG\, HÜGELWE
+ G\, KAPELLENWEG\, KURZE GASSE\, MEIERHOF\, MEIERHOFSTRASSE\, REILWEG\, UNT
+ ERBERGENSTRASSE\, UNTERE HÖHENSTRASSE - Dienstag\, 23. März 2027\, 07:00
+  Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1596/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1582-20270325@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1582/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1634-20270327@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Osterfeuer des SV Wolfau
+DESCRIPTION:Osterfeuer des SV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1634/-/osterfeuer-des-sv-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1635-20270328@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Auferstehungsfeier am Friedhof der Evang. Tochtergemeinde A.B.
+DESCRIPTION:Uhrzeit: 07:00 Uhr\nAuferstehungsfeier am Friedhof der Evang. T
+ ochtergemeinde A.B.\, 07.00 Uhr mit dem MV Wolfau\, FF Wolfau und ÖKB Wol
+ fau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1635/-/auferstehungsfeier-am-friedhof-der-evang-tochtergemeinde-a-b
+END:VEVENT
+BEGIN:VEVENT
+UID:1544-20270331@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1544/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1674-20270401@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Kinderworkshop der Bäckerei Bayer
+DESCRIPTION:Uhrzeit: 15:00 bis 17:30 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1674/-/kinderworkshop-der-baeckerei-bayer
+END:VEVENT
+BEGIN:VEVENT
+UID:1617-20270402@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1617/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1560-20270402@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1560/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1636-20270410@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Dämmerschoppen / Preisschnapsen der ÖVP
+DESCRIPTION:Dämmerschoppen / Preisschnapsen der ÖVP Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1636/-/daemmerschoppen-preisschnapsen-der-oevp
+END:VEVENT
+BEGIN:VEVENT
+UID:1561-20270416@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1561/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1605-20270417@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1605/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1590-20270420@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAHORNGASSE\, APFELGASSE\, BADGASS
+ E\, BIRKENGASSE\, BIRNENGASSE\, BRUNNENGASSE\, BUCHENWEG\, ERLENGASSE\, FE
+ LDGASSE\, FICHTENGASSE\, FRIEDHOFGASSE\, GASEN\, GASSL\, GEWERBEPARK\, GRU
+ NDWEG\, GRUNDWINKEL\, HAUPTSTRASSE\, IM FELD\, KEMETER STRASSE\, KOHLSTATT
+ \, KOHRIEGELWEG\, LÄRCHENGASSE\, MARILLENWEG\, MÜHLWINKEL\, OBERBERGENST
+ RASSE\, OBERE HÖHENSTRASSE\, PANORAMAWEG\, PFIRSICHGASSE\, PODLER\, RASCH
+ LERWEG\, ROSENWEG\, SACKGASSE\, SANDGASSE\, SANDRIEGEL\, SIEDLUNGSSTRASSE\
+ , SONNENWEG\, SPORTPLATZGASSE\, STEINLEITEN\, STERNENGASSE\, WALDGASSE\, W
+ ASSERGASSE\, WEIßKAMMELWEG\, ZAUNGASSE\, ZUSTELGRABEN - Dienstag\, 20. Ap
+ ril 2027\, 07:00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1590/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1638-20270424@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Frühlingskonzert des MV Wolfau
+DESCRIPTION:Frühlingskonzert des Musikvereins Wolfau in der Gemeindehalle
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1638/-/fruehlingskonzert-des-mv-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1639-20270425@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Erstkommunion
+DESCRIPTION:Erstkommunion
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1639/-/erstkommunion
+END:VEVENT
+BEGIN:VEVENT
+UID:1545-20270428@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1545/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1562-20270430@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1562/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1641-20270430@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:SPÖ Maibaumaufstellen\, GH Flasch
+DESCRIPTION:Maibaumaufstellen der SPÖ Wolfau beim Gasthaus Flasch
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1641/-/spoe-maibaumaufstellen-gh-flasch
+END:VEVENT
+BEGIN:VEVENT
+UID:1640-20270430@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:ÖVP Maibaumaufstellen
+DESCRIPTION:Maibaumaufstellen der ÖVP Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1640/-/oevp-maibaumaufstellen
+END:VEVENT
+BEGIN:VEVENT
+UID:1642-20270501@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Maianspielen des MV Wolfau
+DESCRIPTION:Maianspielen des Musikvereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1642/-/maianspielen-des-mv-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1643-20270503@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Urlaubsfahrt des Seniorenbundes
+DESCRIPTION:Urlaubsfahrt des Seniorenbundes
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1643/-/urlaubsfahrt-des-seniorenbundes
+END:VEVENT
+BEGIN:VEVENT
+UID:1618-20270507@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1618/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1583-20270508@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1583/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1563-20270514@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1563/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1644-20270515@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Pfarrausflug der r.-k. Pfarrgemeinde
+DESCRIPTION:Pfarrausflug der röm.-kath. Pfarrgemeinde
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1644/-/pfarrausflug-der-r-k-pfarrgemeinde
+END:VEVENT
+BEGIN:VEVENT
+UID:1597-20270518@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAM GRABEN\, AUGASSE\, BIENENWEG\,
+  ENGE GASSE\, FALKENWEG\, GARTENGASSE\, GRABENHÄUSER\, HOHLWEG\, HÜGELWE
+ G\, KAPELLENWEG\, KURZE GASSE\, MEIERHOF\, MEIERHOFSTRASSE\, REILWEG\, UNT
+ ERBERGENSTRASSE\, UNTERE HÖHENSTRASSE - Dienstag\, 18. Mai 2027\, 07:00 U
+ hr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1597/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1606-20270522@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1606/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1645-20270523@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Dorfkirtag des Verschönerungsvereins Wolfau
+DESCRIPTION:Dorfkirtag des Verschönerungsvereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1645/-/dorfkirtag-des-verschoenerungsvereins-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1546-20270526@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1546/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1531-20270527@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Blutspendeaktion
+DESCRIPTION:Volksschule Wolfau - Turnsaal
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1531/-/blutspendeaktion
+END:VEVENT
+BEGIN:VEVENT
+UID:1646-20270527@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Podlerfest
+DESCRIPTION:Podlerfest
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1646/-/podlerfest
+END:VEVENT
+BEGIN:VEVENT
+UID:1564-20270528@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1564/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1619-20270604@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1619/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1647-20270606@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Frühschoppen der SPÖ
+DESCRIPTION:Frühschoppen der SPÖ Wolfau\, Gemeindehalle
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1647/-/fruehschoppen-der-spoe
+END:VEVENT
+BEGIN:VEVENT
+UID:1565-20270611@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1565/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1648-20270613@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Frühschoppen der ÖVP
+DESCRIPTION:Frühschoppen der ÖVP Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1648/-/fruehschoppen-der-oevp
+END:VEVENT
+BEGIN:VEVENT
+UID:1591-20270615@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAHORNGASSE\, APFELGASSE\, BADGASS
+ E\, BIRKENGASSE\, BIRNENGASSE\, BRUNNENGASSE\, BUCHENWEG\, ERLENGASSE\, FE
+ LDGASSE\, FICHTENGASSE\, FRIEDHOFGASSE\, GASEN\, GASSL\, GEWERBEPARK\, GRU
+ NDWEG\, GRUNDWINKEL\, HAUPTSTRASSE\, IM FELD\, KEMETER STRASSE\, KOHLSTATT
+ \, KOHRIEGELWEG\, LÄRCHENGASSE\, MARILLENWEG\, MÜHLWINKEL\, OBERBERGENST
+ RASSE\, OBERE HÖHENSTRASSE\, PANORAMAWEG\, PFIRSICHGASSE\, PODLER\, RASCH
+ LERWEG\, ROSENWEG\, SACKGASSE\, SANDGASSE\, SANDRIEGEL\, SIEDLUNGSSTRASSE\
+ , SONNENWEG\, SPORTPLATZGASSE\, STEINLEITEN\, STERNENGASSE\, WALDGASSE\, W
+ ASSERGASSE\, WEIßKAMMELWEG\, ZAUNGASSE\, ZUSTELGRABEN - Dienstag\, 15. Ju
+ ni 2026\, 07:00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1591/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1584-20270617@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1584/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1649-20270619@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:60 Jahre Sportverein Wolfau
+DESCRIPTION:60 Jahre Sportverein Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1649/-/60-jahre-sportverein-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1607-20270619@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1607/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1547-20270623@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1547/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1566-20270625@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1566/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1650-20270626@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:FF Bezirksjugendleistungsbewerb
+DESCRIPTION:Bezirksjugendleistungsbewerb der Freiwilligen Feuerwehr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1650/-/ff-bezirksjugendleistungsbewerb
+END:VEVENT
+BEGIN:VEVENT
+UID:1651-20270627@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Autoweihe der Freiwilligen Feuerwehr
+DESCRIPTION:Autoweihe der Freiwilligen Feuerwehr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1651/-/autoweihe-der-freiwilligen-feuerwehr
+END:VEVENT
+BEGIN:VEVENT
+UID:1620-20270702@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1620/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1652-20270703@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Tage der offenen Gartentür bei Fam. Mogg\, Podler 24
+DESCRIPTION:Tage der offenen Gartentür bei Fam. Mogg\, Podler 24
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1652/-/tage-der-offenen-gartentuer-bei-fam-mogg-podler-24
+END:VEVENT
+BEGIN:VEVENT
+UID:1567-20270709@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1567/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1598-20270713@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAM GRABEN\, AUGASSE\, BIENENWEG\,
+  ENGE GASSE\, FALKENWEG\, GARTENGASSE\, GRABENHÄUSER\, HOHLWEG\, HÜGELWE
+ G\, KAPELLENWEG\, KURZE GASSE\, MEIERHOF\, MEIERHOFSTRASSE\, REILWEG\, UNT
+ ERBERGENSTRASSE\, UNTERE HÖHENSTRASSE - Dienstag\, 13. Juli 2027\, 07:00
+  Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1598/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1608-20270717@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1608/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1548-20270721@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1548/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1568-20270723@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1568/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1653-20270724@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Fest des Tennisvereins
+DESCRIPTION:Fest des Tennisvereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1653/-/fest-des-tennisvereins
+END:VEVENT
+BEGIN:VEVENT
+UID:1654-20270724@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Kinderpreisfischen der Teichgemeinschaft
+DESCRIPTION:Kinderpreisfischen der Teichgemeinschaft Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1654/-/kinderpreisfischen-der-teichgemeinschaft
+END:VEVENT
+BEGIN:VEVENT
+UID:1585-20270729@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1585/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1655-20270805@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Fußwallfahrt nach Mariazell
+DESCRIPTION:Fußwallfahrt nach Mariazell
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1655/-/fusswallfahrt-nach-mariazell
+END:VEVENT
+BEGIN:VEVENT
+UID:1621-20270806@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1621/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1569-20270806@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1569/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1592-20270810@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAHORNGASSE\, APFELGASSE\, BADGASS
+ E\, BIRKENGASSE\, BIRNENGASSE\, BRUNNENGASSE\, BUCHENWEG\, ERLENGASSE\, FE
+ LDGASSE\, FICHTENGASSE\, FRIEDHOFGASSE\, GASEN\, GASSL\, GEWERBEPARK\, GRU
+ NDWEG\, GRUNDWINKEL\, HAUPTSTRASSE\, IM FELD\, KEMETER STRASSE\, KOHLSTATT
+ \, KOHRIEGELWEG\, LÄRCHENGASSE\, MARILLENWEG\, MÜHLWINKEL\, OBERBERGENST
+ RASSE\, OBERE HÖHENSTRASSE\, PANORAMAWEG\, PFIRSICHGASSE\, PODLER\, RASCH
+ LERWEG\, ROSENWEG\, SACKGASSE\, SANDGASSE\, SANDRIEGEL\, SIEDLUNGSSTRASSE\
+ , SONNENWEG\, SPORTPLATZGASSE\, STEINLEITEN\, STERNENGASSE\, WALDGASSE\, W
+ ASSERGASSE\, WEIßKAMMELWEG\, ZAUNGASSE\, ZUSTELGRABEN - Dienstag\, 10. Au
+ gust 2027\, 07:00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1592/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1549-20270818@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1549/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1570-20270820@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1570/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1609-20270821@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1609/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1656-20270821@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:ESV Dorfturnier
+DESCRIPTION:Dorfturnier des ESV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1656/-/esv-dorfturnier
+END:VEVENT
+BEGIN:VEVENT
+UID:1622-20270903@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1622/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1571-20270903@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1571/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1657-20270904@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Musikfest mit Bezirksmusikertreffen des MV
+DESCRIPTION:Musikfest mit Bezirksmusikertreffen des MV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1657/-/musikfest-mit-bezirksmusikertreffen-des-mv
+END:VEVENT
+BEGIN:VEVENT
+UID:1658-20270905@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Evang. Tochtergemeinde Gottesdienst
+DESCRIPTION:Uhrzeit: 14:00 Uhr\nGottesdienst mit anschl. Agapefeier der Eva
+ ng. Tochtergemeinde A.B. (Turmschule Wolfau)\, 14.00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1658/-/evang-tochtergemeinde-gottesdienst
+END:VEVENT
+BEGIN:VEVENT
+UID:1599-20270907@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAM GRABEN\, AUGASSE\, BIENENWEG\,
+  ENGE GASSE\, FALKENWEG\, GARTENGASSE\, GRABENHÄUSER\, HOHLWEG\, HÜGELWE
+ G\, KAPELLENWEG\, KURZE GASSE\, MEIERHOF\, MEIERHOFSTRASSE\, REILWEG\, UNT
+ ERBERGENSTRASSE\, UNTERE HÖHENSTRASSE - Dienstag\, 07. September 2027\, 0
+ 7:00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1599/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1586-20270909@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1586/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1550-20270915@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1550/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1572-20270917@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1572/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1610-20270918@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1610/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1623-20271001@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1623/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1573-20271001@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1573/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1659-20271003@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Erntedank- und Pfarrfest der r.-k. Pfarre
+DESCRIPTION:Erntedank- und Pfarrfest der röm.-kath. Pfarre
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1659/-/erntedank-und-pfarrfest-der-r-k-pfarre
+END:VEVENT
+BEGIN:VEVENT
+UID:1660-20271003@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Erntedankgottesdienst Evang. Tochtergemeinde A.B.
+DESCRIPTION:Uhrzeit: 10:45 Uhr\nErntedankgottesdienst der Evang. Tochtergem
+ einde A.B. (Turmschule Wolfau)\, 10.45 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1660/-/erntedankgottesdienst-evang-tochtergemeinde-a-b
+END:VEVENT
+BEGIN:VEVENT
+UID:1593-20271005@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAHORNGASSE\, APFELGASSE\, BADGASS
+ E\, BIRKENGASSE\, BIRNENGASSE\, BRUNNENGASSE\, BUCHENWEG\, ERLENGASSE\, FE
+ LDGASSE\, FICHTENGASSE\, FRIEDHOFGASSE\, GASEN\, GASSL\, GEWERBEPARK\, GRU
+ NDWEG\, GRUNDWINKEL\, HAUPTSTRASSE\, IM FELD\, KEMETER STRASSE\, KOHLSTATT
+ \, KOHRIEGELWEG\, LÄRCHENGASSE\, MARILLENWEG\, MÜHLWINKEL\, OBERBERGENST
+ RASSE\, OBERE HÖHENSTRASSE\, PANORAMAWEG\, PFIRSICHGASSE\, PODLER\, RASCH
+ LERWEG\, ROSENWEG\, SACKGASSE\, SANDGASSE\, SANDRIEGEL\, SIEDLUNGSSTRASSE\
+ , SONNENWEG\, SPORTPLATZGASSE\, STEINLEITEN\, STERNENGASSE\, WALDGASSE\, W
+ ASSERGASSE\, WEIßKAMMELWEG\, ZAUNGASSE\, ZUSTELGRABEN - Dienstag\, 05. Ok
+ tober 2027\, 07:00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1593/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1661-20271009@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Tag der offenen Backstube\, Bäckerei Bayer
+DESCRIPTION:AMA-Entdeckertag "Tag der offenen Backstube" Bäckerei Bayer
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1661/-/tag-der-offenen-backstube-baeckerei-bayer
+END:VEVENT
+BEGIN:VEVENT
+UID:1551-20271013@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1551/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1574-20271015@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1574/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1662-20271017@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Frühschoppen des SV Wolfau
+DESCRIPTION:Frühschoppen des SV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1662/-/fruehschoppen-des-sv-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1587-20271021@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1587/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1611-20271023@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1611/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1675-20271025@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Kinderworkshop der Bäckerei Bayer
+DESCRIPTION:Uhrzeit: 15:00 bis 17:30 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1675/-/kinderworkshop-der-baeckerei-bayer
+END:VEVENT
+BEGIN:VEVENT
+UID:1663-20271026@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:ÖVP Familienwandertag
+DESCRIPTION:Familienwandertag der ÖVP Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1663/-/oevp-familienwandertag
+END:VEVENT
+BEGIN:VEVENT
+UID:1575-20271029@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1575/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1600-20271102@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAM GRABEN\, AUGASSE\, BIENENWEG\,
+  ENGE GASSE\, FALKENWEG\, GARTENGASSE\, GRABENHÄUSER\, HOHLWEG\, HÜGELWE
+ G\, KAPELLENWEG\, KURZE GASSE\, MEIERHOF\, MEIERHOFSTRASSE\, REILWEG\, UNT
+ ERBERGENSTRASSE\, UNTERE HÖHENSTRASSE - Dienstag\, 02. November 2027\, 07
+ :00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1600/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1624-20271105@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1624/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1552-20271110@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1552/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1576-20271112@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1576/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1612-20271120@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1612/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1664-20271120@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Forellenfilet-Schnapsen des Fischereivereins
+DESCRIPTION:Forellenfilet-Schnapsen des Fischereivereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1664/-/forellenfilet-schnapsen-des-fischereivereins
+END:VEVENT
+BEGIN:VEVENT
+UID:1577-20271126@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1577/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1665-20271127@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Glühweinstand des Jagdvereins
+DESCRIPTION:Glühweinstand des Jagdvereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1665/-/gluehweinstand-des-jagdvereins
+END:VEVENT
+BEGIN:VEVENT
+UID:1532-20271128@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Blutspendeaktion
+DESCRIPTION:Volksschule Wolfau - Turnsaal
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1532/-/blutspendeaktion
+END:VEVENT
+BEGIN:VEVENT
+UID:1594-20271130@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAHORNGASSE\, APFELGASSE\, BADGASS
+ E\, BIRKENGASSE\, BIRNENGASSE\, BRUNNENGASSE\, BUCHENWEG\, ERLENGASSE\, FE
+ LDGASSE\, FICHTENGASSE\, FRIEDHOFGASSE\, GASEN\, GASSL\, GEWERBEPARK\, GRU
+ NDWEG\, GRUNDWINKEL\, HAUPTSTRASSE\, IM FELD\, KEMETER STRASSE\, KOHLSTATT
+ \, KOHRIEGELWEG\, LÄRCHENGASSE\, MARILLENWEG\, MÜHLWINKEL\, OBERBERGENST
+ RASSE\, OBERE HÖHENSTRASSE\, PANORAMAWEG\, PFIRSICHGASSE\, PODLER\, RASCH
+ LERWEG\, ROSENWEG\, SACKGASSE\, SANDGASSE\, SANDRIEGEL\, SIEDLUNGSSTRASSE\
+ , SONNENWEG\, SPORTPLATZGASSE\, STEINLEITEN\, STERNENGASSE\, WALDGASSE\, W
+ ASSERGASSE\, WEIßKAMMELWEG\, ZAUNGASSE\, ZUSTELGRABEN - Dienstag\, 30. No
+ vember 2027\, 07:00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1594/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1588-20271202@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Plastikabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1588/-/plastikabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1625-20271203@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 13:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1625/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1666-20271204@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Glühweinstand der ÖVP
+DESCRIPTION:Glühweinstand der ÖVP Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1666/-/gluehweinstand-der-oevp
+END:VEVENT
+BEGIN:VEVENT
+UID:1553-20271204@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Restmüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1553/-/restmuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1578-20271210@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1578/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1667-20271211@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:MV Adventkonzert
+DESCRIPTION:Adventkonzert des Musikvereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1667/-/mv-adventkonzert
+END:VEVENT
+BEGIN:VEVENT
+UID:1613-20271218@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Abfallsammelzentrum
+DESCRIPTION:Uhrzeit: 08:00 bis 10:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1613/-/abfallsammelzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:1579-20271218@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Biomüllabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1579/-/biomuellabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1668-20271218@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Glühweinstand des Nachwuchses SV Wolfau
+DESCRIPTION:Glühweinstand des Nachwuchses des SV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1668/-/gluehweinstand-des-nachwuchses-sv-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1669-20271219@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Vorweihnachtsnachmittag des Tennisvereins
+DESCRIPTION:Vorweihnachtsnachmittag des Tennisvereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1669/-/vorweihnachtsnachmittag-des-tennisvereins
+END:VEVENT
+BEGIN:VEVENT
+UID:1670-20271223@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Glühweinstand SV Wolfau
+DESCRIPTION:Glühweinstand des SV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1670/-/gluehweinstand-sv-wolfau
+END:VEVENT
+BEGIN:VEVENT
+UID:1671-20271227@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Neujahrspielen des Musikvereins
+DESCRIPTION:Neujahrspielen des Musikvereins Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1671/-/neujahrspielen-des-musikvereins
+END:VEVENT
+BEGIN:VEVENT
+UID:1601-20271228@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Altpapierabfuhr
+DESCRIPTION:Uhrzeit: 07:00 bis 17:00 Uhr\nAM GRABEN\, AUGASSE\, BIENENWEG\,
+  ENGE GASSE\, FALKENWEG\, GARTENGASSE\, GRABENHÄUSER\, HOHLWEG\, HÜGELWE
+ G\, KAPELLENWEG\, KURZE GASSE\, MEIERHOF\, MEIERHOFSTRASSE\, REILWEG\, UNT
+ ERBERGENSTRASSE\, UNTERE HÖHENSTRASSE - Dienstag\, 28. Dezember 2027\, 07
+ :00 Uhr bis 17:00 Uhr
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1601/-/altpapierabfuhr
+END:VEVENT
+BEGIN:VEVENT
+UID:1672-20271229@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:SV Wurst-\, Stelzen- u. Kernölschnapsen
+DESCRIPTION:Wurst-\, Stelzen- und Kernölschnapsen des SV Wolfau
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1672/-/sv-wurst-stelzen-u-kernoelschnapsen
+END:VEVENT
+BEGIN:VEVENT
+UID:1673-20271231@gemeinde-wolfau.at
+DTSTAMP:20270101T162745Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Silvesterstand der Feuerwehr beim Gemeindezentrum
+DESCRIPTION:Silvesterstand der Feuerwehr beim Gemeindezentrum
+URL:https://www.gemeinde-wolfau.at/index.php/aktuell/termine/kalender/Event
+ detail/1673/-/silvesterstand-der-feuerwehr-beim-gemeindezentrum
+END:VEVENT
+END:VCALENDAR
